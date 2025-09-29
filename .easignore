@@ -1,0 +1,37 @@
+# Bloquear todo lo que no sea el proyecto
+../
+../../
+
+# Dependencias y builds
+node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+tmp/
+temp/
+
+# Archivos del sistema de Windows
+AppData/
+AppData/**
+ElevatedDiagnostics/
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Archivos sensibles
+*.key
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+*.orig
+*.bak
+.env
+.env.*

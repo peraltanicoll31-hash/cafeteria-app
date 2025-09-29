@@ -1,0 +1,82 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.android/
+.ios/
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# local env files
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# VSCode
+.vscode/
+
+# Prevent Git from tracking Windows user/system folders
+AppData/
+Documents/
+Music/
+Pictures/
+Videos/
+# dependencias
+/node_modules
+/.pnp
+.pnp.js
+
+# Expo
+.expo
+.expo-shared
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Configuración del editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de build
+/dist
+/build
